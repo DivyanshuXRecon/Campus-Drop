@@ -1,0 +1,11 @@
+{
+  "name": "Drop Camp — VIT Bhopal",
+  "description": "Smart parcel & courier management hub for VIT Bhopal University students with dedicated sections for Amazon, Flipkart, Myntra, Ajio, Delhivery, and India Post.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
